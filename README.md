@@ -1,0 +1,14 @@
+# Poornima Rayavarapu · Portfolio
+
+Personal portfolio website: projects, experience, skills and contact.
+
+Built with plain HTML, CSS and JavaScript. No frameworks or build step.
+
+```
+index.html      page structure and content
+css/style.css   design system, layout, light and dark themes
+js/main.js      project data, project details dialog, theme toggle, scroll effects
+images/         profile photo
+```
+
+To run locally, serve the folder (for example `python -m http.server`) and open http://localhost:8000.
